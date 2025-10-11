@@ -89,6 +89,10 @@ def main():
         basepath = "/"
     else:
         basepath = sys.argv[1]
+    if not basepath.startswith("/"):
+        basepath = "/" + basepath
+    if not basepath.endswith("/"):
+        basepath = basepath + "/"
 
     
     initial_dest_prep(dir_path_docs)
